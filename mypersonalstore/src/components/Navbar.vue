@@ -33,7 +33,7 @@
 .NavbarList{
     font-size: 13px;
     font-weight: 600;
-    color: #1C1C1C;
+    color: #162623;
     letter-spacing: -0.01em;
     font-family: 'Plus Jakarta Sans', sans-serif;
     text-transform: none;
@@ -66,7 +66,7 @@
 }
 
 .storecart button:hover {
-    background-color: #333232;
+    background-color: #162623; 
     color: white;
 }
 

@@ -9,10 +9,10 @@ import HomePicture from '../assets/homepicture.avif';
             <h1>
                 Good<br> things,<br> <span>Beautifully</span><br> chosen.
             </h1>
-            <p>Thoughtful pieces for home, wardrobe, and everywhere in between. Selected for the wayyou really live</p>
+            <p>Thoughtful pieces for home, wardrobe, and everywhere in <br>between. Selected for the way you really live</p>
             <div class="section1-button-container">
-                <button class="section1-shop">Shop the colletion &rarr</button>
-                <button class="section1-why">Why Mero</button>
+                <button class="section1-shop-btn">Shop the colletion &rarr;</button>
+                <button class="section1-why-btn">Why Mero</button>
             </div>
         </div>
         <div class="section2-right-side">
@@ -50,9 +50,9 @@ import HomePicture from '../assets/homepicture.avif';
     .section1-left-side p{
         color: rgb(173, 171, 171);
         font-family: 'Plus Jakarta Sans', sans-serif;
-        font-size: 0.8rem;
-        font-weight: 600;
+        font-size: 1rem;
         letter-spacing: -0.01em;
+        word-spacing: 10%;
         padding: 20px;
     }
 
@@ -68,11 +68,12 @@ import HomePicture from '../assets/homepicture.avif';
     .section1-button-container{
         font-family: 'Plus Jakarta Sans', sans-serif;
         display: flex;
-        gap: 5px;
+        gap: 10px;
         justify-content: left;
+        padding: 20px;
     }
 
-    .scection1-shop{
+    .section1-shop-btn{
         word-spacing: 2px;
         letter-spacing: -0.01em;
         text-transform: none;
@@ -82,8 +83,35 @@ import HomePicture from '../assets/homepicture.avif';
         font-size: 13px;
         font-weight: 600;
         width: 200px;
-        padding: 10px;
-        border-radius: 20px; 
+        padding: 15px;
+        border-radius: 30px;
+        transition: transform 0.25s ease;
+    }
+
+    .section1-shop-btn:hover{
+        transform: translateY(-6px);
+        background-color: #FF5A36;
+        border: 1px solid #FF5A36;
+        color: white;
+    }
+
+    .section1-why-btn{
+        word-spacing: 2px;
+        letter-spacing: -0.01em;
+        text-transform: none;
+        color: #1C1C1C;
+        border: 1px solid black;
+        background-color: #F9F6F0;
+        font-size: 13px;
+        font-weight: 600;
+        width: 100px;
+        padding: 15px;
+        border-radius: 30px;
+    }
+
+    .section1-why-btn:hover{
+        background-color: #162623; 
+        color: white;
     }
 
 

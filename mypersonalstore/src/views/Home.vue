@@ -11,7 +11,7 @@ import HomePicture from '../assets/homepicture.avif';
             </h1>
             <p>Thoughtful pieces for home, wardrobe, and everywhere in <br>between. Selected for the way you really live</p>
             <div class="section1-button-container">
-                <button class="section1-shop-btn">Shop the colletion &rarr;</button>
+                <button class="section1-shop-btn">Shop the collection &rarr;</button>
                 <button class="section1-why-btn">Why Mero</button>
             </div>
         </div>
@@ -79,7 +79,7 @@ import HomePicture from '../assets/homepicture.avif';
         text-transform: none;
         color: white;
         border: 1px solid black;
-        background-color: #1C1C1C;
+        background-color: #162623;
         font-size: 13px;
         font-weight: 600;
         width: 200px;
@@ -99,8 +99,8 @@ import HomePicture from '../assets/homepicture.avif';
         word-spacing: 2px;
         letter-spacing: -0.01em;
         text-transform: none;
-        color: #1C1C1C;
-        border: 1px solid black;
+        color: #162623;
+        border: 1px solid #162623;
         background-color: #F9F6F0;
         font-size: 13px;
         font-weight: 600;
@@ -119,11 +119,12 @@ import HomePicture from '../assets/homepicture.avif';
 
     .section2-right-side{
         width: 50%;
-        width: 400px;
         height: 100vh;
+        width: 900px;
         display: flex;
         justify-content: center;
         align-items: center;
+        overflow: hidden;
     }
 
     .section2-right-side img{

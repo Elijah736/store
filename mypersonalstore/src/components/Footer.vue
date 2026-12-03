@@ -42,7 +42,7 @@ footer {
 
 
 .footer-container{
-    background-color: #1C1C1C;
+    background-color: #162623 ;
     display: flex;
     flex-direction: column;
     justify-content: center;

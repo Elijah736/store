@@ -28,6 +28,7 @@
     display: flex;
     flex-direction: row;
     align-items: center;
+    border-bottom: 1px solid rgb(231, 231, 231);
 }
 
 .NavbarList{
@@ -47,6 +48,10 @@
     list-style: none;
 }
 
+.storelogo h1{
+    color: #1C1C1C;
+}
+
 .storelogo span{
     color: #FF5A36;
 }
@@ -55,8 +60,8 @@
     word-spacing: 2px;
     letter-spacing: -0.01em;
     text-transform: none;
-    color: #1C1C1C;
-    border: 1px solid black;
+    color: #162623;
+    border: 1px solid #162623;
     background-color: #F9F6F0;
     font-size: 13px;
     font-weight: 600;

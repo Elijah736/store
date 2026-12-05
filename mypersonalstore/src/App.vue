@@ -1,12 +1,14 @@
 <script setup>
 import Navbar from './components/Navbar.vue';
 import Footer from './components/Footer.vue';
-import Home from './views/Home.vue';
+import section1Home from './components/section1-home.vue';
+import section2 from './components/section2-home.vue';
 </script>
 
 <template>
   <Navbar></Navbar>
-  <Home></Home>
+  <section1Home></section1Home>
+  <section2></section2>
   <Footer></Footer>
 </template>
 

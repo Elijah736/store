@@ -7,7 +7,7 @@ import section2 from './components/section2-home.vue';
 
 <template>
   <Navbar></Navbar>
-  <section1Home></section1Home>
+  <section1Home></section1Home><br>
   <section2></section2>
   <Footer></Footer>
 </template>

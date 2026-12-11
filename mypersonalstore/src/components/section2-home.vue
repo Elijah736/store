@@ -47,40 +47,72 @@ import picture4 from '../assets/picture4.avif';
 .section2-container{
     display: flex;
     justify-content: center;
+    flex-direction: column;
 }
 
 .section2-header{
-    display: flex;
-    padding: 20px;
-    text-align: center;
+    padding: 10px;
+    text-align: left;
+    margin-left: 170px;
+}
+
+.section2-header h1{
+    font-size: 70px;
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #162623;
+    font-weight: 500;
 }
 
 .section2-header p{
+    font-family: 'Plus Jakarta Sans', sans-serif;
     color: #FF5A36;
     text-transform: uppercase;
-    font-weight: 700;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.5cap;
 }
 
 .section2-items {
     justify-content: center;
     display: flex;
-    gap: 10px;
     flex-direction: row;
 }
 
 .section2-cards-container{
+    padding: 50px;
     display: flex;
     justify-content: center;
-    gap: 10px;
+    gap: 50px;
     flex-wrap: wrap;
 }
 
 .section2-card{
-    width: 250px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    width: 350px;
     height: auto;
     object-fit: cover;
-    border: 10px;
-    padding: 10px;
-    border: 1px solid black;
+    /* padding: 10px; */
+}
+
+.section2-card p{
+    padding: 5px;
+    
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+
+}
+
+.section2-card img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 </style>

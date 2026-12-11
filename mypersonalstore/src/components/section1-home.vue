@@ -51,7 +51,7 @@ import HomePicture from '../assets/homepicture.avif';
         color: rgb(173, 171, 171);
         font-family: 'Plus Jakarta Sans', sans-serif;
         font-size: 1rem;
-        letter-spacing: -0.01em;
+        letter-spacing: 0.1cap;
         word-spacing: 10%;
         padding: 20px;
     }

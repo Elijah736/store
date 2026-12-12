@@ -10,33 +10,33 @@ import picture4 from '../assets/picture4.avif';
         <div class="section2-header">
             <p>picked for you</p>
             <h1>Worth Keeping Close.</h1>
-            <!-- <button>Shop All &rarr;</button> -->
+            <button class="section2-button">Shop All &rarr;</button>
         </div>
         <div class="section2-items">
             <div class="section2-cards-container">
                 <div class="section2-card">
                     <img src="../assets/picture1.avif" alt="">
-                    <p>Accessories</p>
-                    <p>Solstice Sunglasses</p>
-                    <p>78$</p>
+                    <p class="section2-product-class">Accessories</p>
+                    <p class="section2-product-name">Solstice Sunglasses</p>
+                    <p class="section2-product-price">78$</p>
                 </div>
                 <div class="section2-card">
                     <img src="../assets/picture2.avif" alt="">
-                    <p>Jewelry</p>
-                    <p>Luna Pearl Drops</p>
-                    <p>56$</p>
+                    <p class="section2-product-class">Jewelry</p>
+                    <p class="section2-product-name">Luna Pearl Drops</p>
+                    <p class="section2-product-price">56$</p>
                 </div>
                 <div class="section2-card">
                     <img src="../assets/picture3.avif" alt="">
-                    <p>Home</p>
-                    <p>Sunday Table Set</p>
-                    <p>94$</p>
+                    <p class="section2-product-class">Home</p>
+                    <p class="section2-product-name">Sunday Table Set</p>
+                    <p class="section2-product-price">94$</p>
                 </div>
                 <div class="section2-card">
                     <img src="../assets/picture4.avif" alt="">
-                    <p>Accessories</p>
-                    <p>Studio Timepiece</p>
-                    <p>128$</p>
+                    <p class="section2-product-class">Accessories</p>
+                    <p class="section2-product-name">Studio Timepiece</p>
+                    <p class="section2-product-price">128$</p>
                 </div>
             </div>
         </div>
@@ -45,6 +45,7 @@ import picture4 from '../assets/picture4.avif';
 
 <style scoped>
 .section2-container{
+    margin-top: 100px;
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -54,6 +55,20 @@ import picture4 from '../assets/picture4.avif';
     padding: 10px;
     text-align: left;
     margin-left: 170px;
+}
+
+.section2-button{
+    margin-top: 20px;
+    border: none;
+    background-color: white;
+    border-bottom: 1px solid #162623;
+    padding: 5px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 0.1cap;
+}
+
+.section2-button:hover{
+    cursor: pointer;
 }
 
 .section2-header h1{
@@ -97,15 +112,32 @@ import picture4 from '../assets/picture4.avif';
     /* padding: 10px; */
 }
 
-.section2-card p{
-    padding: 5px;
-    
+.section2-product-class{
+    text-transform: uppercase;
+    color: gray;
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 500;
+    letter-spacing: 0.1cap;
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
 
+.section2-product-name{
+    margin-bottom: 10px;
+    color: #162623;
+    font-size: 20px;
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.section2-product-price{
+    color: #162623;
+    font-size: 20px;
+    font-family: 'Playfair Display', Georgia, serif;
 }
 
 .section2-card img{
+    margin-bottom: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -114,5 +146,11 @@ import picture4 from '../assets/picture4.avif';
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.section2-card img:hover{
+    transform: scale(1.06);
 }
 </style>

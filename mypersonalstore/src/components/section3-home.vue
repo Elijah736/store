@@ -15,16 +15,16 @@ import picture from '../assets/section3-picture.avif';
             <hr>
             <div class="section3-sub-cards-container">
                 <div class="section3-sub-card">
-                    <p>42</p>
-                    <p>Small makers</p>
+                    <p class="section3-stats-heading">42</p>
+                    <p class="section3-stats-text">Small makers</p>
                 </div>
                 <div class="section3-sub-card">
-                    <P>100%</P>
-                    <p>Considered</p>
+                    <P class="section3-stats-heading">100%</P>
+                    <p class="section3-stats-text">Considered</p>
                 </div>
                 <div class="section3-sub-card">
-                    <p>24h</p>
-                    <p>Fast dispatch</p>
+                    <p class="section3-stats-heading">24h</p>
+                    <p class="section3-stats-text">Fast dispatch</p>
                 </div>
             </div>
         </div>
@@ -41,6 +41,13 @@ import picture from '../assets/section3-picture.avif';
     display: flex;
     justify-content: center;
     gap: 20px;
+}
+
+.section3-right-side-contents hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(22, 38, 35, 0.3);
+    margin: 20px 0;
 }
 
 .section3-left-side{
@@ -65,12 +72,18 @@ import picture from '../assets/section3-picture.avif';
     width: 50%;
     justify-content: center;
     align-items: center;
-    padding: 100px;
+    padding: 80px;
 }
 
 
-.scetion3-right-side-contents{
+.section3-right-side-contents {
     display: flex;
+    justify-content: center;
+    text-align: left;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    width: 100%;
 }
 
 .section3-colored-text{
@@ -79,26 +92,51 @@ import picture from '../assets/section3-picture.avif';
     font-weight: 400;
 }
 
-.section3-right-side h1{
+.section3-right-side h1 {
     font-family: 'Playfair Display', Georgia, serif;
     font-size: 70px;
     color: #162623;
     font-weight: 400;
+    line-height: 1.2;
+    margin: 10px 0;
 }
 
-.section3-right-side p{
+.section3-right-side-contents > p {
     color: rgb(56, 55, 55);
     font-family: 'Plus Jakarta Sans', sans-serif;
-    padding: 30px;
+    padding: 0;
+    line-height: 1.8;
+    margin: 0 0 20px;
 }
 
-.section3-sub-cards-container{
-    text-align: center;
-    padding: 20px;
-    justify-content: left;
+.section3-sub-cards-container {
     display: flex;
-    gap: 50px;
-    font-size: 18px;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 60px;
+    padding: 25px 0;
+}
+
+.section3-sub-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 0;
+    gap: 12px;
+}
+
+.section3-stats-heading{
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.section3-stats-text{
+    color: rgb(56, 55, 55);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
     font-weight: 400;
 }
 

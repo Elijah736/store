@@ -150,4 +150,85 @@ footer {
     padding: 20px;
     color: white;
 }
+
+/* Responsiveness */
+
+@media (max-width: 990px) {
+    .footer-nav {
+        padding: 56px 24px 36px;
+        gap: 32px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .footer-nav br {
+        display: none;
+    }
+
+    .section1 {
+        width: 100%;
+        padding: 0 0 12px;
+    }
+
+    .section2,
+    .section3,
+    .section4 {
+        flex: 1 1 calc(33.333% - 22px);
+        min-width: 140px;
+        padding: 8px 0;
+    }
+
+    .footer-hr {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-nav {
+        padding: 44px 16px 28px;
+        gap: 24px;
+    }
+
+    .section2,
+    .section3,
+    .section4 {
+        flex: 1 1 calc(50% - 12px);
+        gap: 14px;
+    }
+
+    .footer-hr {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    .footer-bottom-section {
+        padding: 16px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section1,
+    .section2,
+    .section3,
+    .section4 {
+        width: 100%;
+        flex: none;
+        padding: 0;
+        gap: 12px;
+    }
+
+    .section2:hover,
+    .section3:hover,
+    .section4:hover {
+        transform: none;
+    }
+}
+
 </style>

@@ -76,6 +76,7 @@ const isMenuOpen = ref(false);
 }
 
 .storecart button {
+  font-family: 'Plus Jakarta Sans', sans-serif;
   word-spacing: 2px;
   letter-spacing: -0.01em;
   color: #162623;

@@ -9,7 +9,7 @@ import section4 from './components/section4-home.vue';
 
 <template>
   <Navbar></Navbar>
-  <section1Home></section1Home><br>
+  <section1Home></section1Home>
   <section2></section2>
   <section3></section3>
   <section4></section4>

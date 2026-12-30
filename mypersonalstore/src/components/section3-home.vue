@@ -36,8 +36,8 @@ import picture from '../assets/section3-picture.avif';
 
 .section3-container{
     background: #9ec9b7;
-    margin-top: 50px;
-    margin-bottom: 50px;
+    padding-top: 50px;
+    /* margin-bottom: 50px; */
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -138,6 +138,115 @@ import picture from '../assets/section3-picture.avif';
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 13px;
     font-weight: 400;
+}
+
+
+/* Responsiveness */
+
+@media (max-width: 990px) {
+    .section3-container {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 48px;
+        gap: 0;
+    }
+
+    .section3-left-side,
+    .section3-right-side {
+        width: 100%;
+        height: auto;
+    }
+
+    .section3-left-side {
+        padding: 0 24px;
+    }
+
+    .section3-left-side img {
+        width: 100%;
+        max-width: 420px;
+        height: 520px;
+        border-radius: 220px 220px 20px 20px;
+    }
+
+    .section3-right-side {
+        padding: 40px 24px 56px;
+    }
+
+    .section3-right-side h1 {
+        font-size: 48px;
+        line-height: 1.1;
+    }
+
+    .section3-sub-cards-container {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .section3-container {
+        padding-top: 36px;
+    }
+
+    .section3-left-side {
+        padding: 0 16px;
+    }
+
+    .section3-left-side img {
+        max-width: 100%;
+        height: 380px;
+        border-radius: 180px 180px 16px 16px;
+    }
+
+    .section3-right-side {
+        padding: 32px 16px 44px;
+    }
+
+    .section3-right-side h1 {
+        font-size: 36px;
+        line-height: 1.12;
+    }
+
+    .section3-right-side h1 br {
+        display: none;
+    }
+
+    .section3-right-side-contents > p {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .section3-sub-cards-container {
+        gap: 16px;
+        padding: 16px 0 0;
+    }
+
+    .section3-stats-heading {
+        font-size: 22px;
+    }
+
+    .section3-stats-text {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section3-left-side img {
+        height: 320px;
+        border-radius: 150px 150px 16px 16px;
+    }
+
+    .section3-right-side h1 {
+        font-size: 32px;
+    }
+
+    .section3-sub-cards-container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .section3-sub-card {
+        flex: 1 1 40%;
+    }
 }
 
 </style>

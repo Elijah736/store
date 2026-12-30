@@ -44,9 +44,11 @@ import picture4 from '../assets/picture4.avif';
 </template>
 
 <style scoped>
+
+
 .section2-container{
     background-color: #F9F6F0;
-    margin-top: 100px;
+    padding-top: 100px;
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -59,9 +61,9 @@ import picture4 from '../assets/picture4.avif';
 }
 
 .section2-button{
-    margin-top: 20px;
+    padding-top: 20px;
     border: none;
-    background-color: white;
+    background-color: #F9F6F0;
     border-bottom: 1px solid #162623;
     padding: 5px;
     font-family: 'Plus Jakarta Sans', sans-serif;
@@ -118,27 +120,30 @@ import picture4 from '../assets/picture4.avif';
     color: gray;
     font-family: 'Plus Jakarta Sans', sans-serif;
     letter-spacing: 0.1cap;
+    padding: 5px;
     font-size: 10px;
     font-weight: 600;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    padding-top: 10px;
+    /* margin-bottom: 10px; */
 }
 
 .section2-product-name{
-    margin-bottom: 10px;
+    /* margin-bottom: 10px; */
     color: #162623;
+    padding: 5px;
     font-size: 20px;
     font-family: 'Playfair Display', Georgia, serif;
 }
 
 .section2-product-price{
+    padding: 5px;
     color: #162623;
     font-size: 20px;
     font-family: 'Playfair Display', Georgia, serif;
 }
 
 .section2-card img{
-    margin-bottom: 20px;
+    /* margin-bottom: 20px; */
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -154,4 +159,85 @@ import picture4 from '../assets/picture4.avif';
 .section2-card img:hover{
     transform: scale(1.06);
 }
+
+
+
+/* Responsiveness */
+
+
+@media (max-width: 990px) {
+    .section2-container {
+        padding-top: 64px;
+    }
+
+    .section2-header {
+        margin-left: 0;
+        padding: 0 24px;
+        text-align: center;
+    }
+
+    .section2-header h1 {
+        font-size: 48px;
+    }
+
+    .section2-cards-container {
+        width: 100%;
+        padding: 36px 24px;
+        gap: 28px;
+    }
+
+    .section2-card {
+        width: calc(50% - 14px);
+    }
+}
+
+@media (max-width: 600px) {
+    .section2-container {
+        padding-top: 48px;
+    }
+
+    .section2-header {
+        padding: 0 16px;
+    }
+
+    .section2-header h1 {
+        font-size: 36px;
+        line-height: 1.05;
+    }
+
+    .section2-header p {
+        letter-spacing: 0.25em;
+    }
+
+    .section2-cards-container {
+        padding: 28px 16px;
+        gap: 24px;
+    }
+
+    .section2-card {
+        width: 100%;
+    }
+
+    .section2-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .section2-product-name,
+    .section2-product-price {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section2-header h1 {
+        font-size: 32px;
+    }
+
+    .section2-button {
+        font-size: 13px;
+        padding: 8px 4px;
+    }
+}
+
 </style>

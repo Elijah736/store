@@ -27,6 +27,8 @@ import HomePicture from '../assets/homepicture.avif';
     /* Section 1 styling */
 
     .section1-container{
+        /* background-color: #F6F1EA; */
+        background-color: #F9F6F0;
         display: flex;
         justify-content: center;
     }

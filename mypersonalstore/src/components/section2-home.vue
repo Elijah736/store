@@ -45,6 +45,7 @@ import picture4 from '../assets/picture4.avif';
 
 <style scoped>
 .section2-container{
+    background-color: #F9F6F0;
     margin-top: 100px;
     display: flex;
     justify-content: center;
